@@ -9,4 +9,5 @@ the most amzing stand tht has ever standed
 
 
 **it is a monument for my real life desk after my real life psu died and took the mobo with it and cpu too **
-it just displays the cpu one ram stick and the gpu 
+it just displays the cpu one ram stick and the gpu ofc 
+
