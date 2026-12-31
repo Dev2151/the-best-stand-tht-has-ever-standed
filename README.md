@@ -15,9 +15,11 @@ the most amzing stand tht has ever standed
 * its a good stand if ur pc parts add up to around 750 usd 
 * and ur gpu is 2 slot
 * and u have a am4 cpu
-* all the 3d files are available
+* all the 3d files are available 
 * the lapse file shows the entire of this project except for some sensitive parts which i have cut or blured
 * ik it looks bad with the texture free tier can only get u so far
+  # AI WAS USED IT WAS ONLY USED FOR GATHERING INFO U CAN SEE IT IN THE LAPSE FILE
+  
 
 
 
