@@ -9,5 +9,15 @@ the most amzing stand tht has ever standed
 
 
 **it is a monument for my real life desk after my real life psu died and took the mobo with it and cpu too **
-it just displays the cpu one ram stick and the gpu ofc 
+* it just displays the cpu one ram stick and the gpu ofc 
+* its hard to make a few sentences on this as this is a simple thing 
+* i just dont want my parts to sit idly
+* its a good stand if ur pc parts add up to around 750 usd 
+* and ur gpu is 2 slot
+* and u have a am4 cpu
+* all the 3d files are available
+* the lapse file shows the entire of this project except for some sensitive parts which i have cut or blured
+* ik it looks bad with the texture free tier can only get u so far
+
+
 
