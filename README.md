@@ -25,7 +25,7 @@ the most amzing stand tht has ever standed
    
 | there  | is no | bom |
 | :--- | :---: | ---: |
-| cause it is a  | a singel thing made fully out of plastic | ok |
+| cause it is a  | a singel thing made fully out of plastic | https://www.youtube.com/watch?v=kyDGzb8XMKI |
 
   
   
