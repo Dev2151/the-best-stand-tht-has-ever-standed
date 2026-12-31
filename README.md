@@ -25,7 +25,6 @@ the most amzing stand tht has ever standed
    
 | there  | is no | bom |
 | :--- | :---: | ---: |
-| Left-aligned | Centered | Right-aligned |
 | cause it is a  | a singel thing made fully out of plastic | ok |
 
   
