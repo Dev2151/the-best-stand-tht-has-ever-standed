@@ -6,6 +6,8 @@ linkies <3
 
 the most amzing stand tht has ever standed
 <img width="828" height="487" alt="image" src="https://github.com/user-attachments/assets/99027ee4-c64f-4942-a3e1-d8feef31f813" />
-it is a monument for my real life desk after my real life psu died and took the mobo with it and cpu too 
+
+
+****it is a monument for my real life desk after my real life psu died and took the mobo with it and cpu too ****
 
 
