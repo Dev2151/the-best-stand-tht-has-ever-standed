@@ -18,7 +18,9 @@ the most amzing stand tht has ever standed
 * all the 3d files are available 
 * the lapse file shows the entire of this project except for some sensitive parts which i have cut or blured
 * ik it looks bad with the texture free tier can only get u so far
+* 
   # AI WAS USED IT WAS ONLY USED FOR GATHERING INFO U CAN SEE IT IN THE LAPSE FILE
+  # ALL THE 3D FILES ARE IN THE ALL THE 3D FILES 
   
 
 
